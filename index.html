@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Скриншоты — макет 1920</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="page-wrapper">
+
+    <header class="header">
+      <img src="img/logo.png" alt="logo" class="logo">
+      <div class="header-title">Скриншоты</div>
+
+      <div class="header-auth">
+        <button class="auth-btn register-btn" id="open-register">Регистрация</button>
+        <button class="auth-btn login-btn" id="open-login">Вход</button>
+      </div>
+    </header>
+
+    <div class="canvas">
+
+      <h1 class="title">Июль, 2022</h1>
+
+      <div class="cards">
+        <!-- Твои карточки -->
+        <div class="card"><img src="img/img1.jpg" alt=""><div class="card-overlay"><p class="card-date">Добавлено 1 августа</p></div></div>
+        <div class="card"><img src="img/img2.jpg" alt=""><div class="card-overlay"><p class="card-date">Добавлено 2 августа</p></div></div>
+        <div class="card"><img src="img/img3.jpg" alt=""><div class="card-overlay"><p class="card-date">Добавлено 3 августа</p></div></div>
+        <div class="card"><img src="img/img4.jpg" alt=""><div class="card-overlay"><p class="card-date">Добавлено 4 августа</p></div></div>
+        <div class="card"><img src="img/img5.jpg" alt=""><div class="card-overlay"><p class="card-date">Добавлено 1 августа</p></div></div>
+        <div class="card"><img src="img/img6.jpg" alt=""><div class="card-overlay"><p class="card-date">Добавлено 2 августа</p></div></div>
+        <div class="card"><img src="img/img7.jpg" alt=""><div class="card-overlay"><p class="card-date">Добавлено 3 августа</p></div></div>
+        <div class="card"><img src="img/img8.jpg" alt=""><div class="card-overlay"><p class="card-date">Добавлено 4 августа</p></div></div>
+        <div class="card"><img src="img/img9.jpg" alt=""><div class="card-overlay"><p class="card-date">Добавлено 1 августа</p></div></div>
+        <div class="card"><img src="img/img10.jpg" alt=""><div class="card-overlay"><p class="card-date">Добавлено 2 августа</p></div></div>
+        <div class="card"><img src="img/img11.jpg" alt=""><div class="card-overlay"><p class="card-date">Добавлено 3 августа</p></div></div>
+        <div class="card"><img src="img/img12.jpg" alt=""><div class="card-overlay"><p class="card-date">Добавлено 4 августа</p></div></div>
+
+      </div>
+
+      <button class="show-more">Показать ещё</button>
+      <button class="add-screenshot">Добавить скриншот</button>
+    </div>
+
+    <footer class="footer">
+      <a class="footer-left" href="mailto:info@gmail.com">info@gmail.com</a>
+      <div class="footer-right">Информация о разработчике</div>
+    </footer>
+
+  </div>
+
+  <!-- ✅ ОДНА ПРАВИЛЬНАЯ МОДАЛКА -->
+  <div class="modal" id="modal">
+    <div class="modal-window">
+
+      <img src="img/close.png" class="close-btn" id="modal-close">
+
+      <div class="switch-header">
+        <button class="switch-btn active" id="tab-register">Регистрация</button>
+        <button class="switch-btn" id="tab-login">Авторизация</button>
+      </div>
+        <form class="register-form form active" id="register-form">
+          <div class="form-body">
+          <div class="input-block big">
+            <input type="text" placeholder="Ваше имя">
+          </div>
+
+          <div class="row">
+            <div class="input-block small">
+              <input type="email" placeholder="Email">
+            </div>
+            <div class="input-block small">
+              <input type="text" placeholder="Мобильный телефон">
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="input-block small">
+              <input type="password" placeholder="Пароль">
+            </div>
+            <div class="input-block small">
+              <input type="password" placeholder="Повторите пароль">
+            </div>
+          </div>
+
+          <div class="checkbox-block">
+            <input type="checkbox" id="agree">
+            <label for="agree">Согласен на обработку персональных данных</label>
+          </div>
+          
+
+          <button class="submit-btn" id="regBtn" disabled>Зарегистрироваться</button>
+        </form>
+
+        <!-- ✅ Форма входа -->
+        <form class="login-form form" id="login-form">
+          <div class="input-block">
+            <input type="email" placeholder="Email" required>
+          </div>
+          <div class="input-block">
+            <input type="password" placeholder="Пароль" required>
+          </div>
+
+          <button class="submit-btn">Войти</button>
+        </form>
+
+    </div>
+  </div>
+
+<button class="add-screenshot">Добавить скриншот</button>
+
+<input type="file" id="uploadScreenshot" accept="image/*" hidden>
+
+<script src="script.js"></script>
+</body>
+</html>
